@@ -161,8 +161,8 @@ License
 This project is licensed under the MIT License. See the LICENSE file for details.
 Contact
 
-Project maintained by [Your Name] - [your.email@example.com]
-GitHub: https://github.com/yourusername
+Project maintained by [ Ninad Gowda ] - [ninadgowda777@gmail.com]
+GitHub: https://github.com/ninadgowdru
 
 Thank you for using DarkGuard! Protecting networks, empowering defenders.
 ## License
