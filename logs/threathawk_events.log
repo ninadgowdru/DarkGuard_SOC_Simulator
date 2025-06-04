@@ -1,0 +1,282 @@
+{"timestamp": "2025-06-04T12:05:31.539354Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "admin", "ip": "192.168.1.100", "reasons": ["Suspicious login attempt"]}}
+{"timestamp": "2025-06-04T12:10:17.398550Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:10:22.398851Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "10.0.0.15", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T12:10:27.399080Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "bob", "ip": "203.0.113.7", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T12:10:35.399297Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:10:45.399528Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T12:10:54.399913Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:10:59.400245Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "charlie", "ip": "10.0.0.15", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T12:11:07.400508Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:11:13.400845Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:11:21.401187Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:11:31.401546Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:11:39.401775Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "172.16.5.4", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T12:11:47.402021Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:11:52.402266Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:11:58.402501Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "203.0.113.7", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T12:12:07.402770Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:12:17.403170Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:12:22.403420Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:12:28.403681Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:12:35.403997Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "10.0.0.15", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T12:12:40.404272Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:12:49.404596Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:12:54.404923Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:13:00.405300Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:13:05.405636Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "10.0.0.15", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T12:13:12.405955Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "203.0.113.7", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T12:13:21.406243Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:13:30.406517Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "alice", "ip": "10.0.0.15", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T12:13:40.406832Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:13:48.407133Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:13:55.407433Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "alice", "ip": "192.168.1.101", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T12:14:00.407658Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "10.0.0.15", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T12:14:05.407914Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:14:15.408174Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "172.16.5.4", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T12:14:23.408535Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:14:29.408925Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:14:34.409305Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:14:43.409564Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:14:50.409819Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:14:58.410154Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:15:08.410408Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "192.168.1.101", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T12:15:13.410643Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:15:20.410983Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:15:30.411186Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:15:36.411397Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "192.168.1.101", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T12:15:43.411740Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T12:15:50.412007Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "alice", "ip": "192.168.1.101", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T12:15:57.412401Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:16:06.412685Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "203.0.113.7", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T12:16:11.413004Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "alice", "ip": "203.0.113.7", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T12:16:20.413326Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:16:30.413570Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "203.0.113.7", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T12:16:40.413864Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:16:48.414236Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:16:53.414489Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "172.16.5.4", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T12:17:00.414873Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:17:05.415099Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "10.0.0.15", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T12:17:11.415384Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T12:17:17.415795Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "charlie", "ip": "172.16.5.4", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T12:17:22.416119Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:17:30.416410Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "192.168.1.101", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T12:17:40.416782Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:17:45.417041Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:17:50.417290Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:17:55.417550Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T12:18:01.417800Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:18:10.418176Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "10.0.0.15", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T12:18:20.418443Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:18:30.418700Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:18:38.419087Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:18:47.419476Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:18:52.419722Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Brute force attack"]}}
+{"timestamp": "2025-06-04T12:19:02.419971Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:19:09.420347Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:19:17.420734Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "alice", "ip": "10.0.0.15", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T12:19:24.421115Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:19:31.421346Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "bob", "ip": "192.168.1.101", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T12:19:38.421646Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:19:46.421966Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:19:51.422208Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "charlie", "ip": "192.168.1.101", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T12:20:01.422496Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:20:06.422772Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:20:12.423111Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "10.0.0.15", "reasons": ["Brute force attack"]}}
+{"timestamp": "2025-06-04T12:20:21.423502Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "admin", "ip": "172.16.5.4", "reasons": ["Brute force attack"]}}
+{"timestamp": "2025-06-04T12:20:26.423762Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T12:20:32.424094Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T12:20:40.424339Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "192.168.1.101", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T12:20:46.424711Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:02:56.139305Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:03:06.140030Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:03:15.140449Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "bob", "ip": "10.0.0.15", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T13:03:22.140718Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "192.168.1.101", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:03:32.140988Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:03:41.141340Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:03:46.141651Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:03:52.141975Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:04:01.142292Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:04:07.142659Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:04:13.142922Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:04:19.143190Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "203.0.113.7", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:04:24.143565Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "10.0.0.15", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:04:29.143925Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:04:37.144247Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:04:42.144699Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:04:48.145213Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:04:57.145443Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:05:02.145817Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:05:07.146156Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:05:16.146575Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:05:24.147153Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:05:31.147433Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:05:39.147825Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:05:45.148163Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:05:50.148457Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "bob", "ip": "172.16.5.4", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T13:05:58.148823Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:06:05.149232Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "203.0.113.7", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:06:10.149620Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "bob", "ip": "203.0.113.7", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T13:06:19.149850Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:06:26.150102Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:06:31.150391Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:06:38.150774Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:06:45.151101Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:06:54.151457Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:06:59.151797Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "alice", "ip": "172.16.5.4", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:07:06.152082Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:07:15.152496Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:07:23.152736Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "172.16.5.4", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T13:07:32.153121Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:07:37.153411Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:07:43.153645Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "172.16.5.4", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:07:50.153910Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "alice", "ip": "172.16.5.4", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:07:58.154168Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "172.16.5.4", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:08:05.154409Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:08:13.154612Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:08:19.154970Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:08:28.155346Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:08:35.155740Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "10.0.0.15", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:08:41.156067Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:08:47.156312Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:08:54.156642Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:09:03.157049Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "alice", "ip": "192.168.1.101", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:09:12.157418Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "charlie", "ip": "10.0.0.15", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T13:09:21.157685Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:09:26.158022Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:09:31.158313Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:09:37.158600Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:09:43.158980Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "203.0.113.7", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:09:50.159361Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:09:56.159755Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "bob", "ip": "172.16.5.4", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T13:10:04.160012Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:10:09.160345Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:10:15.160609Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "bob", "ip": "10.0.0.15", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T13:10:20.160990Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:10:26.161382Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "192.168.1.101", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:10:31.161703Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "10.0.0.15", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:10:38.162093Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "203.0.113.7", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T13:10:43.162472Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:10:52.162735Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "203.0.113.7", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:11:02.163124Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:11:07.163502Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "bob", "ip": "10.0.0.15", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T13:11:14.163881Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "203.0.113.7", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:11:22.164274Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "172.16.5.4", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T13:11:28.164667Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:11:37.164914Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "charlie", "ip": "192.168.1.101", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T13:11:47.165294Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:11:53.165525Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "10.0.0.15", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:11:59.165910Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "203.0.113.7", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:12:09.166172Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T13:12:19.166535Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:12:29.166828Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "bob", "ip": "10.0.0.15", "reasons": ["Brute force attack"]}}
+{"timestamp": "2025-06-04T13:12:39.167394Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:12:46.167816Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "charlie", "ip": "192.168.1.101", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T13:12:53.168120Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "alice", "ip": "192.168.1.101", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:12:59.168373Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:13:04.168665Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "10.0.0.15", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:13:11.168978Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "bob", "ip": "10.0.0.15", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T13:13:18.169261Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "172.16.5.4", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:13:24.169652Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "10.0.0.15", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:13:29.169954Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:13:35.170256Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "203.0.113.7", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:13:42.170648Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "192.168.1.101", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:13:50.171075Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "alice", "ip": "172.16.5.4", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:13:58.171449Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:14:03.171834Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T13:14:10.172188Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:14:19.172516Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "alice", "ip": "172.16.5.4", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:14:24.172912Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:14:34.173303Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:14:39.173534Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Brute force attack"]}}
+{"timestamp": "2025-06-04T13:14:47.173818Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:14:57.174039Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:15:04.174285Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "203.0.113.7", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:15:09.174521Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "admin", "ip": "203.0.113.7", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T13:15:15.174795Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:15:25.175086Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "10.0.0.15", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T13:15:31.175334Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "192.168.1.101", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T13:15:37.175612Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:15:44.175883Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "10.0.0.15", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:15:49.176192Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:15:58.176464Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:16:06.176810Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:16:16.177074Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "192.168.1.101", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:16:25.177290Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "admin", "ip": "203.0.113.7", "reasons": ["Brute force attack"]}}
+{"timestamp": "2025-06-04T13:16:34.177553Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T13:16:44.178009Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:16:53.178360Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:16:58.178664Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:17:05.178914Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "192.168.1.101", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:17:15.179295Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:17:21.179682Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "203.0.113.7", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:17:29.180066Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:17:35.180396Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:17:43.180714Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "203.0.113.7", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:17:48.181094Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:17:55.181354Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:18:05.181659Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "203.0.113.7", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:18:15.181911Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:18:22.182320Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:18:32.182577Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:18:38.182962Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:18:45.183355Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "192.168.1.101", "reasons": ["Brute force attack"]}}
+{"timestamp": "2025-06-04T13:18:53.183588Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "203.0.113.7", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:18:58.183963Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:19:05.184346Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "charlie", "ip": "172.16.5.4", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T13:19:11.184651Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "alice", "ip": "192.168.1.101", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:19:18.185041Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "203.0.113.7", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:19:28.185352Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:19:36.185728Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:19:46.186107Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:19:52.186506Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:19:59.186908Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:20:08.187299Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:20:13.187688Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:20:21.188086Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:20:31.188475Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "alice", "ip": "172.16.5.4", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:20:36.188861Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:20:43.189266Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:20:48.189645Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:20:53.190027Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:21:01.190418Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:21:11.190814Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:21:17.191210Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:21:26.191608Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:21:31.191991Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "alice", "ip": "192.168.1.101", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:21:37.192372Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:21:43.192760Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "172.16.5.4", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:21:51.193002Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:21:57.193437Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:22:04.193853Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "192.168.1.101", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T13:22:09.194245Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "203.0.113.7", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:22:15.194629Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "admin", "ip": "203.0.113.7", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:22:20.195021Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:22:30.195311Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:22:37.195614Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "192.168.1.101", "reasons": ["Brute force attack"]}}
+{"timestamp": "2025-06-04T13:22:47.195948Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:22:57.196298Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "charlie", "ip": "203.0.113.7", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T13:23:06.196664Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "203.0.113.7", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:23:14.197039Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:23:22.197432Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:23:29.197701Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "alice", "ip": "203.0.113.7", "reasons": ["SQL injection detected"]}}
+{"timestamp": "2025-06-04T13:23:37.197971Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:23:42.198355Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:23:52.198738Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "203.0.113.7", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:23:57.199124Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:24:02.199514Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:24:08.199788Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "203.0.113.7", "reasons": ["Multiple failed logins"]}}
+{"timestamp": "2025-06-04T13:24:15.200169Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:24:21.200559Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:24:27.200950Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:24:32.201253Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:24:39.201579Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "charlie", "ip": "10.0.0.15", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T13:24:47.201974Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "172.16.5.4", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:24:57.202259Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:25:07.202619Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "alice", "ip": "10.0.0.15", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:25:12.202848Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:25:21.203188Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "charlie", "ip": "192.168.1.101", "reasons": ["Unusual IP access"]}}
+{"timestamp": "2025-06-04T13:25:31.203558Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "admin", "ip": "172.16.5.4", "reasons": ["Routine scan"]}}
+{"timestamp": "2025-06-04T13:25:38.203899Z", "module": "ai_classifier", "data": {"severity": "benign", "username": "bob", "ip": "192.168.1.101", "reasons": ["Normal user login"]}}
+{"timestamp": "2025-06-04T13:25:46.204162Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "admin", "ip": "192.168.1.101", "reasons": ["Malware upload attempt"]}}
+{"timestamp": "2025-06-04T13:25:56.204471Z", "module": "ai_classifier", "data": {"severity": "malicious", "username": "bob", "ip": "172.16.5.4", "reasons": ["Brute force attack"]}}
+{"timestamp": "2025-06-04T13:26:04.204816Z", "module": "ai_classifier", "data": {"severity": "suspicious", "username": "bob", "ip": "203.0.113.7", "reasons": ["Unusual IP access"]}}
