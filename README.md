@@ -1,169 +1,147 @@
-# DarkGuard
+# DarkGuard SOC Simulator
 
-**DarkGuard** is an advanced AI-powered Security Operations Center (SOC) simulator designed to provide real-time network threat detection, analysis, and visualization. It combines multiple cybersecurity modules such as AI-driven threat classification, network traffic monitoring, automated alerting, and integration-ready threat intelligence feeds into a unified, extensible platform.
-
----
-
-## Table of Contents
-
-- [Project Overview](#project-overview)  
-- [Features](#features)  
-- [Architecture](#architecture)  
-- [Installation & Setup](#installation--setup)  
-- [Usage](#usage)  
-- [Modules](#modules)  
-- [Extensibility](#extensibility)  
-- [Contributing](#contributing)  
-- [License](#license)  
-- [Contact](#contact)  
+[![GitHub license](https://img.shields.io/github/license/ninadgowdru/DarkGuard_SOC_Simulator)](https://github.com/ninadgowdru/DarkGuard_SOC_Simulator/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/ninadgowdru/DarkGuard_SOC_Simulator?style=flat)](https://github.com/ninadgowdru/DarkGuard_SOC_Simulator/stargazers)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/downloads/)
+[![Docker](https://img.shields.io/badge/docker-%23007ACC.svg?logo=docker&logoColor=white)](https://www.docker.com/)
 
 ---
 
-## Project Overview
+## 📖 Overview
 
-DarkGuard is designed to simulate a real-world SOC environment with powerful detection capabilities using AI and rule-based engines. It processes live or simulated network data, flags suspicious activities, categorizes threats by severity, and presents actionable insights through an intuitive dashboard. The project is ideal for cybersecurity professionals, enthusiasts, and students looking to understand SOC operations or showcase advanced security skills.
-
----
-
-## Features
-
-- **AI-Powered Threat Classification:**  
-  Machine learning models classify alerts by severity (benign, suspicious, malicious).  
-
-- **Real-Time Log Ingestion:**  
-  Supports live network logs ingestion from multiple sources (e.g., Suricata, syslog).  
-
-- **Automated Threat Intelligence Feed Parsing:**  
-  Integrates MITRE ATT&CK and CVE databases for enriched threat context.  
-
-- **Multi-Module SOC Simulation:**  
-  Includes network traffic analysis, anomaly detection, and endpoint monitoring modules.  
-
-- **Interactive Dashboard:**  
-  Real-time event visualization with filters, color-coded threat levels, and detailed alert views.  
-
-- **Automated Alerts & Notifications:**  
-  Supports email and Telegram alerts for high-severity incidents.  
-
-- **Dockerized Deployment:**  
-  Easy setup and deployment with Docker containers for all components.  
+**DarkGuard** is a sophisticated, AI‑powered **Security Operations Center (SOC) simulator**. It ingests live or synthetic network logs, classifies threats with machine‑learning models, enriches alerts with MITRE ATT&CK & CVE intelligence, and visualises incidents in an interactive dashboard. Ideal for security analysts, educators, and developers who want a realistic SOC environment without the overhead of a production deployment.
 
 ---
 
-## Architecture
+## ✨ Key Features
+
+- **AI‑driven threat classification** – ML models rank alerts as *benign*, *suspicious* or *malicious*.
+- **Real‑time log ingestion** – Supports Suricata, Syslog, PCAP and custom sources.
+- **Threat‑intel enrichment** – Automatic mapping to MITRE ATT&CK techniques and CVE details.
+- **Modular architecture** – Plug‑in style modules for traffic analysis, endpoint monitoring, etc.
+- **Interactive Streamlit dashboard** – Filter, search, and visualise events instantly.
+- **Alerting** – Email and Telegram notifications for high‑severity incidents.
+- **Dockerised deployment** – One‑command container setup for reproducible environments.
+
+---
+
+## 🏗️ Architecture
 
 ```plaintext
-+-------------------------+        +------------------------+
-|  Network Log Sources     | -----> |  Log Parser & Normalizer| 
-| (Suricata, Syslog, PCAP)|        +------------------------+
-+-------------------------+                   |
-                                              v
-                                  +---------------------------+
-                                  | AI Threat Classification   |
-                                  +---------------------------+
-                                              |
-                                              v
-                                  +---------------------------+
-                                  | Central Event Log Storage  |
-                                  +---------------------------+
-                                              |
-                                              v
-                                  +---------------------------+
-                                  | Real-Time Dashboard UI     |
-                                  +---------------------------+
++---------------------+      +---------------------------+
+| Network Log Sources | --->| Log Parser & Normalizer   |
+| (Suricata, Syslog) |      +---------------------------+
++---------------------+               |
+                                      v
+                           +---------------------------+
+                           | AI Threat Classification |
+                           +---------------------------+
+                                      |
+                                      v
+                           +---------------------------+
+                           | Central Event Store       |
+                           +---------------------------+
+                                      |
+                                      v
+                           +---------------------------+
+                           | Real‑Time Dashboard UI    |
+                           +---------------------------+
+```
 
-Installation & Setup
-Prerequisites
+---
 
-    Python 3.8+
+## 📦 Installation & Setup
 
-    Docker & Docker Compose (optional, for containerized deployment)
+### Prerequisites
 
-    Git
+- **Python 3.8+**
+- **Git**
+- **Docker & Docker‑Compose** (optional, for containerised run)
 
-Clone the Repository
+### Local (Python) Installation
 
-git clone https://github.com/yourusername/DarkGuard.git
-cd DarkGuard
+```bash
+# Clone the repository
+git clone https://github.com/ninadgowdru/DarkGuard_SOC_Simulator.git
+cd DarkGuard_SOC_Simulator/DarkGuard_SOC_Simulator
 
-Install Python Dependencies
-
+# Install Python dependencies
 pip install -r requirements.txt
 
-Configure Environment Variables
+# (Optional) Create a .env file for alerts/email configuration
+cp .env.example .env
+# Edit .env as needed
+```
 
-Create a .env file to configure optional settings like email/Telegram alerts, log paths, etc. See .env.example for reference.
-Run Threat Simulation and Dashboard
+### Docker Deployment (recommended)
 
-    Start log simulation:
+```bash
+# Build and start all services
+docker-compose up --build -d
+```
 
+The dashboard will be reachable at `http://localhost:8501`.
+
+---
+
+## 🚀 Quick Start
+
+```bash
+# Simulate threat traffic
 python simulate_threats.py
 
-    Start the DarkGuard dashboard:
+# Launch the dashboard
+python main.py   # or open http://localhost:8501 if using Docker
+```
 
-python main.py
+---
 
-Docker Deployment (Optional)
+## 📚 Usage Guide
 
-Build and run using Docker Compose:
+- **Dashboard** – Browse alerts, filter by module, severity, or IP address.
+- **Alert configuration** – Edit `config/alerts.yaml` to customise email/Telegram rules.
+- **Extending parsers** – Add new log‑format parsers under `parsers/`.
+- **Training your own model** – Place custom ML models in `models/` and update `core/incident_response.py`.
 
-docker-compose up --build
+---
 
-Usage
+## 🧩 Modules Overview
 
-    The dashboard opens in your default browser at http://localhost:8501.
+| Module                | Description                                            |
+|-----------------------|--------------------------------------------------------|
+| AI Classifier         | ML‑based threat scoring                               |
+| Network Analyzer      | Packet parsing & anomaly detection                    |
+| Threat‑Intel Parser   | MITRE ATT&CK & CVE enrichment                         |
+| Alert Manager         | Email/Telegram notifications                           |
+| Dashboard UI          | Streamlit front‑end for real‑time visualisation        |
+| Log Collector         | Centralised log aggregation from multiple sources      |
 
-    View real-time threat events with color-coded severity.
+---
 
-    Use filters to focus on specific modules, severity levels, or IP addresses.
+## 🤝 Contributing
 
-    Configure alerting rules in the config/alerts.yaml file.
+Contributions are welcome! Follow these steps:
 
-    Integrate additional data feeds by adding parsers in the parsers/ directory.
+1. Fork the repository.
+2. Create a feature branch: `git checkout -b feature/YourFeature`.
+3. Implement your changes and ensure they adhere to **PEP 8**.
+4. Add unit tests where applicable.
+5. Commit with a clear message and push: `git push origin feature/YourFeature`.
+6. Open a Pull Request describing the enhancement.
 
-Modules
-Module	Description
-AI Classifier	Classifies threat events using ML models
-Network Traffic Analyzer	Parses network packets and flags anomalies
-Threat Intelligence Parser	Parses MITRE ATT&CK and CVE feeds
-Alert Manager	Sends automated notifications via Email/Telegram
-Dashboard UI	Streamlit-based real-time visualization
-Log Collector	Aggregates logs from various sources
-Extensibility
+---
 
-DarkGuard is modular and designed for easy integration:
+## 📄 License
 
-    Add new parsers for different log formats in the parsers/ folder.
+Distributed under the **MIT License**. See the `LICENSE` file for details.
 
-    Extend the AI models with your own training data in the models/ directory.
+---
 
-    Customize the dashboard UI components located in gui/.
+## 📞 Contact
 
-    Add new alerting channels or workflows in the alerts/ module.
+**Ninad Gowda** – [ninadgowda777@gmail.com](mailto:ninadgowda777@gmail.com)  
+GitHub: <https://github.com/ninadgowdru>
 
-Contributing
+---
 
-Contributions are welcome! Please follow these steps:
-
-    Fork the repository.
-
-    Create your feature branch (git checkout -b feature/YourFeature).
-
-    Commit your changes (git commit -m 'Add new feature').
-
-    Push to your branch (git push origin feature/YourFeature).
-
-    Open a Pull Request describing your changes.
-
-Please ensure your code adheres to PEP 8 standards and includes tests where applicable.
-License
-
-This project is licensed under the MIT License. See the LICENSE file for details.
-Contact
-
-Project maintained by [ Ninad Gowda ] - [ninadgowda777@gmail.com]
-GitHub: https://github.com/ninadgowdru
-
-Thank you for using DarkGuard! Protecting networks, empowering defenders.
-## License
-MIT License
+*Empowering defenders with AI‑driven SOC simulation.*
